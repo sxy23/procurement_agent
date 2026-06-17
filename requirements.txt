@@ -1,0 +1,7 @@
+openai
+chromadb
+langchain
+langchain-community
+fastapi
+uvicorn
+streamlit

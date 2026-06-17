@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+config.ini
+.env
+*.db
+.env.local
+.venv/
+venv/
